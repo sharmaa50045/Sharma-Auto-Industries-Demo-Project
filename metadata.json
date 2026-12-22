@@ -1,0 +1,6 @@
+{
+  "name": "Sharma Auto Industries",
+  "description": "B2B product catalogue for Sharma Auto Industries — manufacturer of automotive electrical parts including wiring harnesses, bulb holder assemblies, LED lamps, horns, connectors, and sheet metal pressed parts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
